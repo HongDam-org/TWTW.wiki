@@ -27,7 +27,7 @@
 
 ---
 
-**최종 구조 UML**
+**전략 패턴을 사용한 전체 구조**
 ![image](https://github.com/HongDam-org/TWTW/assets/89020004/35c3d380-0223-4756-804e-afb353c5ecbc)
 
 **Repository의 추상화**
