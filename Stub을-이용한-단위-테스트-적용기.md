@@ -27,6 +27,9 @@
 
 ---
 
+**최종 구조 UML**
+![](https://github.com/HongDam-org/TWTW/assets/89020004/9de883cf-d850-4891-bf03-06adb0d1a257)
+
 **Repository의 추상화**
 
 ```java
@@ -324,7 +327,7 @@ class MemberServiceTest extends LoginTest {
 > 컨트롤러 Layer에서의 Request & Response 테스트를 위해 Service를 mock으로 만들어 테스트 작성
 >
 
-```
+```Java
     @Test
     @DisplayName("닉네임이 중복되었는가")
     void duplicate() throws Exception {
