@@ -1,4 +1,5 @@
 주요 탐구 내용
+
 [문자열 쿼리 FULL Text Index 적용 (평균 Latency 2.63s -> 0.53s 4.96배 개선)](https://github.com/HongDam-org/TWTW/wiki/FULL-Text-Index-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 
 [FCM 알림 비동기 처리를 위한 RabbitMQ와 데드레터 처리](https://github.com/HongDam-org/TWTW/wiki/RabbitMQ-%EB%8D%B0%EB%93%9C%EB%A0%88%ED%84%B0-%EC%B2%98%EB%A6%AC-%EC%A0%81%EC%9A%A9%EA%B8%B0)
