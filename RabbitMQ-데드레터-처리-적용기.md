@@ -28,8 +28,7 @@
 ![스크린샷 2024-03-20 오후 4 39 21](https://github.com/HongDam-org/TWTW/assets/89020004/c7ccae21-379f-4e4a-ab34-a7c9232e9f05)
 
 - 데드레터가 발생한 경우 상단의 RabbitListener로 전송된다.
-- RabbitMQ는 데드레터를 데드레터 큐에 추가한다.
-- 이후 로깅을 수행한 이후 개발자의 Slack으로 알림을 전송한다.
+- 여러 단계에 걸친 RabbitMQ를 통한 로직은 없었으며, 로깅을 수행한 이후 개발자의 Slack으로 알림을 전송한다.
 
 ### 결론
 
