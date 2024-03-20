@@ -25,7 +25,7 @@
 
 - 알림을 위한 RabbitMQ queue에서 발생한 오류는 데드레터로 메시지가 전달되도록 연결하였다.
 
-![image](https://github.com/HongDam-org/TWTW/assets/84346055/5940ff1d-a834-4a6a-aef4-9d7e28f4b027)
+![스크린샷 2024-03-20 오후 4 39 21](https://github.com/HongDam-org/TWTW/assets/89020004/c7ccae21-379f-4e4a-ab34-a7c9232e9f05)
 
 - 데드레터가 발생한 경우 상단의 RabbitListener로 전송된다.
 - RabbitMQ는 데드레터를 데드레터 큐에 추가한다.
