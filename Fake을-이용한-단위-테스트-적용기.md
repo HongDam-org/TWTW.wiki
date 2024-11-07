@@ -18,7 +18,7 @@
 - **Repository Test**
     - DB를 통한 접근이 수행되는가에 초점을 맞추어 테스트 코드 작성
 - **Service Test**
-    - Stub을 활용하여 DB 접근을 하지 않고 서비스 로직에만 초점을 맞추어 테스트 코드 작성
+    - Fake을 활용하여 DB 접근을 하지 않고 서비스 로직에만 초점을 맞추어 테스트 코드 작성
 - **Controller Test**
     - mock을 활용하여 Service 로직을 타지 않고 테스트 수행
     - 테스트를 수행하면서 자동으로 rest docs 생성
@@ -79,10 +79,10 @@ public interface JpaMemberRepository extends JpaRepository<Member, UUID>, Member
 
 ```
 
-**테스트용 StubRepository**
+**테스트용 FakeRepository**
 
 ```java
-public class StubMemberRepository implements MemberRepository {
+public class FakeMemberRepository implements MemberRepository {
 
     private final Map<UUID, Member> map = new HashMap<>();
 
@@ -147,12 +147,12 @@ public class StubMemberRepository implements MemberRepository {
 }
 ```
 
-> 각 기능별 StubRepository를 만든 후 StubConfig를 통해 테스트 시 빈으로 주입되도록 설정
+> 각 기능별 FakeRepository를 만든 후 FakeConfig를 통해 테스트 시 빈으로 주입되도록 설정
 >
 
 ```java
 @TestConfiguration
-public class StubConfig {
+public class FakebConfig {
 
     private final Map<UUID, Friend> map = new HashMap<>();
 
@@ -257,9 +257,9 @@ class MemberRepositoryTest extends RepositoryTest {
 
 ---
 
-> 서비스 로직 테스트를 위해 StubRepository를 이용하여 테스트 작성
+> 서비스 로직 테스트를 위해 FakeRepository를 이용하여 테스트 작성
 >
-- MemberServiceTest의 경우 주입받는 memberRepository는 StubRepository
+- MemberServiceTest의 경우 주입받는 memberRepository는 FakeRepository
 
 ```java
 @DisplayName("MemberService의")
@@ -356,7 +356,7 @@ class MemberServiceTest extends LoginTest {
 
 ---
 
-- **Stub을 사용하여 유연한 처리**
+- **Fake을 사용하여 유연한 처리**
     - Repository Layer가 **JPA에 종속적이지 않고** 테스트에 용이한 **유연한 구조** 가져감
     - Controller 테스트의 경우 하나의 메서드만 mocking하면 되었지만, Service 테스트에서는 많은 의존성 때문에 모두 mock으로 처리하기에 부담, 같은 메서드도 매번 mock 처리하기에도 어려움
 
