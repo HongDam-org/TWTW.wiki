@@ -28,7 +28,7 @@
 ---
 
 **전략 패턴을 사용한 전체 구조**
-![image](https://github.com/HongDam-org/TWTW/assets/89020004/2b4a97bc-1627-4bf8-94c9-235563630de2)
+![image](https://github.com/user-attachments/assets/ff25484e-5249-4263-b348-5887601bb537)
 
 **Repository의 추상화**
 
